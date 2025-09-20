@@ -592,6 +592,13 @@
   dependencies:
     "@liveblocks/core" "3.3.0"
 
+"@liveblocks/client@3.7.1":
+  version "3.7.1"
+  resolved "https://registry.yarnpkg.com/@liveblocks/client/-/client-3.7.1.tgz#0316d9a02b150a73f564ac1f0bd0f223c78f18e6"
+  integrity sha512-vyjJJHv7lkX0B5fYTS0VEx+MPA7uMlNhlsySs7rQI4K00EKo+OBfG+eTl3B9RAG09dNs5Z/0vB0d8ATxFAuyKA==
+  dependencies:
+    "@liveblocks/core" "3.7.1"
+
 "@liveblocks/core@3.3.0":
   version "3.3.0"
   resolved "https://registry.yarnpkg.com/@liveblocks/core/-/core-3.3.0.tgz#faaa42bcef911bd4fc1701e37cad61221eec21a5"
