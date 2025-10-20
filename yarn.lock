@@ -592,6 +592,13 @@
   dependencies:
     "@liveblocks/core" "3.3.0"
 
+"@liveblocks/client@3.9.0":
+  version "3.9.0"
+  resolved "https://registry.yarnpkg.com/@liveblocks/client/-/client-3.9.0.tgz#5cdd71e9c7ab0da8f38a45a72cd3f3fca271a696"
+  integrity sha512-cDEZ8IIU4MdprrRtXZk2B75S4fAcoc5mw/WoTpxs4W5C460s+EPBH3zn/P5vZgydKpp+dTb9Hx9ga8tlcYABPg==
+  dependencies:
+    "@liveblocks/core" "3.9.0"
+
 "@liveblocks/core@3.3.0":
   version "3.3.0"
   resolved "https://registry.yarnpkg.com/@liveblocks/core/-/core-3.3.0.tgz#faaa42bcef911bd4fc1701e37cad61221eec21a5"
@@ -601,6 +608,11 @@
   version "3.7.1"
   resolved "https://registry.yarnpkg.com/@liveblocks/core/-/core-3.7.1.tgz#4583e3be431f3c33420b529e3e82eddd8cd87478"
   integrity sha512-xeASXOU5RnyJh9uZiac5w1HqR7D2MzD6hX+hLfkQY2a/rFip9kDi3WXY7J2TXqs8VB+Do3e0bYKATwGaZoOlvw==
+
+"@liveblocks/core@3.9.0":
+  version "3.9.0"
+  resolved "https://registry.yarnpkg.com/@liveblocks/core/-/core-3.9.0.tgz#156e0b4d6f2800623c69db7913b01af448bf8f4b"
+  integrity sha512-ISjRQz5GryKD3YHaMspQnbwOIH9eLPmbXeunep8I+h8pe0W1PZ/cHJoqZOAtqA3v7eA2IeuSDO5tP4/lAqENqQ==
 
 "@liveblocks/node@3.7.1":
   version "3.7.1"
